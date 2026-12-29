@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Species visualization asset",
+  "type": "object",
+  "required": ["id", "taxon_id", "kind", "sources", "format"],
+  "properties": {
+    "id": {"type": "string"},
+    "taxon_id": {"type": "string"},
+    "kind": {"enum": ["verified_scan", "human_authored", "ai_reconstruction", "photo"]},
+    "format": {"enum": ["glb", "jpeg", "png", "webp"]},
+    "model_version": {"type": "string"},
+    "sources": {"type": "array", "minItems": 1, "items": {"type": "object", "required": ["record_id", "license", "attribution"], "properties": {"record_id": {"type": "string"}, "license": {"type": "string"}, "attribution": {"type": "string"}, "url": {"type": "string", "format": "uri"}}}}
+  },
+  "allOf": [{"if": {"properties": {"kind": {"const": "ai_reconstruction"}}}, "then": {"required": ["model_version"], "properties": {"format": {"const": "glb"}}}}]
+}

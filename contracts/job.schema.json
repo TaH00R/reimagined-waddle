@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Reconstruction job status",
+  "type": "object",
+  "required": ["id", "taxon_id", "status", "stage"],
+  "properties": {
+    "id": {"type": "string", "minLength": 1},
+    "taxon_id": {"type": "string", "minLength": 1},
+    "status": {"enum": ["queued", "running", "succeeded", "failed", "cancelled"]},
+    "stage": {"enum": ["queued", "retrieving", "segmenting", "reconstructing", "texturing", "validating", "exporting", "complete", "failed", "cancelled"]},
+    "asset_id": {"type": "string"},
+    "error_code": {"type": "string"}
+  },
+  "allOf": [
+    {"if": {"properties": {"status": {"const": "succeeded"}}}, "then": {"required": ["asset_id"], "properties": {"stage": {"const": "complete"}}}},
+    {"if": {"properties": {"status": {"const": "failed"}}}, "then": {"required": ["error_code"], "properties": {"stage": {"const": "failed"}}}}
+  ],
+  "additionalProperties": false
+}

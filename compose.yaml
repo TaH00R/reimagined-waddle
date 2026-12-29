@@ -1,0 +1,17 @@
+name: reimagined-waddle
+services:
+  db:
+    image: postgis/postgis:16-3.5
+    environment:
+      POSTGRES_USER: waddle
+      POSTGRES_PASSWORD: local_dev_only
+      POSTGRES_DB: waddle
+    ports: ["127.0.0.1:5432:5432"]
+    volumes: ["db:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "waddle"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+volumes:
+  db:
