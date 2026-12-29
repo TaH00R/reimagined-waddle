@@ -1,0 +1,32 @@
+[project]
+name = "waddle-reconstruction"
+version = "0.1.0"
+description = "Reconstruction worker for Reimagined Waddle"
+license = "MIT"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "torch>=2.6",
+  "transformers>=4.45,<5",
+  "einops",
+  "omegaconf",
+  "trimesh",
+  "scikit-image",
+  "fast-simplification",
+  "scipy",
+  "xatlas",
+  "onnxruntime",
+  "pillow",
+  "numpy",
+  "psycopg[binary]>=3.2",
+  "httpx",
+]
+
+[dependency-groups]
+dev = ["pytest", "jsonschema"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "vendor"]

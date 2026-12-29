@@ -1,0 +1,269 @@
+{
+ "about": "Fixed input set for python -m waddle.benchmark. Images are not stored in the repository.",
+ "images": [
+  {
+   "taxon_id": "worms:105816",
+   "name": "Sphyrna lewini",
+   "group": "Sharks",
+   "title": "Corl0184 (27688326114).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Corl0184_%2827688326114%29.jpg/960px-Corl0184_%2827688326114%29.jpg",
+   "license": "Public domain",
+   "attribution": "NOAA Photo Library",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Corl0184_(27688326114).jpg",
+   "sha256": "9e10eaa49d21acb46f631dcaa86879b113a49a93862cd94830730069289b70ec"
+  },
+  {
+   "taxon_id": "worms:105838",
+   "name": "Carcharodon carcharias",
+   "group": "Sharks",
+   "title": "Carcharodon carcharias.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Carcharodon_carcharias.jpg/960px-Carcharodon_carcharias.jpg",
+   "license": "Public domain",
+   "attribution": "Sharkdiver.com",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Carcharodon_carcharias.jpg",
+   "sha256": "6c70391ae3b18e0af9052f5100f1678f95646bd4b2dc0a1def3694f4b57cda9c"
+  },
+  {
+   "taxon_id": "worms:105847",
+   "name": "Rhincodon typus",
+   "group": "Sharks",
+   "title": "Whale shark Georgia aquarium.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Whale_shark_Georgia_aquarium.jpg/960px-Whale_shark_Georgia_aquarium.jpg",
+   "license": "CC BY-SA 2.5",
+   "attribution": "User:Zac Wolf (original), en:User:Stefan (cropping)",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Whale_shark_Georgia_aquarium.jpg",
+   "sha256": "71723b2d73b03570b49baa5298a15bc5a85ce1b30e9b757373d8cf5af73bc895"
+  },
+  {
+   "taxon_id": "worms:107253",
+   "name": "Homarus gammarus",
+   "group": "Crabs, lobsters and shrimp",
+   "title": "KreeftbijDenOsse.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/KreeftbijDenOsse.jpg/960px-KreeftbijDenOsse.jpg",
+   "license": "Public domain",
+   "attribution": "Bart Braun",
+   "page_url": "https://commons.wikimedia.org/wiki/File:KreeftbijDenOsse.jpg",
+   "sha256": "60eb205af365619ecf5d8b10f4405bf3eab00bb6c5c30725acf6809632a27646"
+  },
+  {
+   "taxon_id": "worms:107381",
+   "name": "Carcinus maenas",
+   "group": "Crabs, lobsters and shrimp",
+   "title": "Carcinus maenas.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Carcinus_maenas.jpg/960px-Carcinus_maenas.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Hans Hillewaert",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Carcinus_maenas.jpg",
+   "sha256": "a808d19bc45ed26fe47aa123752b72bac156aa41f0ec3acddbcbdebb4e30b9d7"
+  },
+  {
+   "taxon_id": "worms:123776",
+   "name": "Asterias rubens",
+   "group": "Sea stars, urchins and cucumbers",
+   "title": "Asterias rubens.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Asterias_rubens.jpg/960px-Asterias_rubens.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Hans Hillewaert",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Asterias_rubens.jpg",
+   "sha256": "5da8cae929c1b1ed78f029e0fb4c4e4fa7f037afd465498ae5cabdaa0001d88e"
+  },
+  {
+   "taxon_id": "worms:124316",
+   "name": "Paracentrotus lividus",
+   "group": "Sea stars, urchins and cucumbers",
+   "title": "Paracentrotus lividus Banyuls 2.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Paracentrotus_lividus_Banyuls_2.jpg/960px-Paracentrotus_lividus_Banyuls_2.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Frédéric Ducarme",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Paracentrotus_lividus_Banyuls_2.jpg",
+   "sha256": "8fcc98cade25ec9519fd55673ed2b0f772e520dea68c8af3f6218e9589cd7028"
+  },
+  {
+   "taxon_id": "worms:127029",
+   "name": "Thunnus thynnus",
+   "group": "Bony fishes",
+   "title": "Bluefin-big.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Bluefin-big.jpg/960px-Bluefin-big.jpg",
+   "license": "Public domain",
+   "attribution": "Unknown author Unknown author",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Bluefin-big.jpg",
+   "sha256": "b7450beb7dbee0741bbb7314f76738831edf29d2d7a5bb3e2d6e4a0f8fd1c224"
+  },
+  {
+   "taxon_id": "worms:127405",
+   "name": "Mola mola",
+   "group": "Bony fishes",
+   "title": "Mola mola.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Mola_mola.jpg/960px-Mola_mola.jpg",
+   "license": "Public domain",
+   "attribution": "U.S. National Oceanic and Atmospheric Administration",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Mola_mola.jpg",
+   "sha256": "1474f4996333ef1452276a1cc1b22c75056018748aff54953984e7e923225044"
+  },
+  {
+   "taxon_id": "worms:135306",
+   "name": "Aurelia aurita",
+   "group": "Jellyfish and comb jellies",
+   "title": "Aurelia aurita (Cnidaria) Luc Viatour.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Aurelia_aurita_%28Cnidaria%29_Luc_Viatour.jpg/960px-Aurelia_aurita_%28Cnidaria%29_Luc_Viatour.jpg",
+   "license": "CC BY-SA 3.0",
+   "attribution": "Luc Viatour",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Aurelia_aurita_(Cnidaria)_Luc_Viatour.jpg",
+   "sha256": "f3645db2e4fb444ff0a8fc24376401adb5a374027162180263d6ac6f01a79995"
+  },
+  {
+   "taxon_id": "worms:137102",
+   "name": "Orcinus orca",
+   "group": "Whales and dolphins",
+   "title": "Type C Orcas 2.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Type_C_Orcas_2.jpg/960px-Type_C_Orcas_2.jpg",
+   "license": "Public domain",
+   "attribution": "Photo by Robert Pitman.",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Type_C_Orcas_2.jpg",
+   "sha256": "81ded4c2efa65a07fe959770e33a40e2597899ee988acbf8e105802eed72822f"
+  },
+  {
+   "taxon_id": "worms:137111",
+   "name": "Tursiops truncatus",
+   "group": "Whales and dolphins",
+   "title": "Tursiops truncatus 01-cropped.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Tursiops_truncatus_01-cropped.jpg/960px-Tursiops_truncatus_01-cropped.jpg",
+   "license": "Public domain",
+   "attribution": "NASA",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Tursiops_truncatus_01-cropped.jpg",
+   "sha256": "2d1dd00e87989c1d567a09f8237f0d22d8819d540f7645fd7deaca83624b19ae"
+  },
+  {
+   "taxon_id": "worms:137206",
+   "name": "Chelonia mydas",
+   "group": "Reptiles",
+   "title": "Green sea turtle (Chelonia mydas) Moorea.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Green_sea_turtle_%28Chelonia_mydas%29_Moorea.jpg/960px-Green_sea_turtle_%28Chelonia_mydas%29_Moorea.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Charles J. Sharp",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Green_sea_turtle_(Chelonia_mydas)_Moorea.jpg",
+   "sha256": "fea2d25f6c106d39f85b56a33d993cf220dc20b026a30afb1d943199606c4776"
+  },
+  {
+   "taxon_id": "worms:140605",
+   "name": "Octopus vulgaris",
+   "group": "Octopus, squid and nautilus",
+   "title": "Octopus vulgaris2.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Octopus_vulgaris2.jpg/960px-Octopus_vulgaris2.jpg",
+   "license": "CC BY-SA 3.0",
+   "attribution": "Beckmannjan",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Octopus_vulgaris2.jpg",
+   "sha256": "d9c5b0cc4f43803b51d9540dc4790841ec5d0ac879ad7c6954cff78bd3aa241d"
+  },
+  {
+   "taxon_id": "worms:141444",
+   "name": "Sepia officinalis",
+   "group": "Octopus, squid and nautilus",
+   "title": "Sepia común (Sepia officinalis), Parque natural de la Arrábida, Portugal, 2020-07-21, DD 62.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Sepia_com%C3%BAn_%28Sepia_officinalis%29%2C_Parque_natural_de_la_Arr%C3%A1bida%2C_Portugal%2C_2020-07-21%2C_DD_62.jpg/960px-Sepia_com%C3%BAn_%28Sepia_officinalis%29%2C_Parque_natural_de_la_Arr%C3%A1bida%2C_Portugal%2C_2020-07-21%2C_DD_62.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Diego Delso",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Sepia_com%C3%BAn_(Sepia_officinalis),_Parque_natural_de_la_Arr%C3%A1bida,_Portugal,_2020-07-21,_DD_62.jpg",
+   "sha256": "98d34607c9952037c9fe3575be70dbd9131231ebf399543baa40300ceea00e08"
+  },
+  {
+   "taxon_id": "worms:150514",
+   "name": "Limulus polyphemus",
+   "group": "Horseshoe crabs and sea spiders",
+   "title": "Limulus polyphemus (aq.).jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Limulus_polyphemus_%28aq.%29.jpg/960px-Limulus_polyphemus_%28aq.%29.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Hans Hillewaert",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Limulus_polyphemus_(aq.).jpg",
+   "sha256": "a2127e27e04319e1593b66f53c0776d5f653376e058a7f1ee5f0fa66710f0dbd"
+  },
+  {
+   "taxon_id": "worms:159509",
+   "name": "Trichechus manatus",
+   "group": "Seals and sea cows",
+   "title": "Manatee with calf.PD - colour corrected.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Manatee_with_calf.PD_-_colour_corrected.jpg/960px-Manatee_with_calf.PD_-_colour_corrected.jpg",
+   "license": "Public domain",
+   "attribution": "Galen Rathbun",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Manatee_with_calf.PD_-_colour_corrected.jpg",
+   "sha256": "d3849d065bdcd738e116ca529340b9fa7c9116c313fa3718d26a69ed6a968915"
+  },
+  {
+   "taxon_id": "worms:159559",
+   "name": "Pterois volitans",
+   "group": "Bony fishes",
+   "title": "Red Lionfish Pterois volitans Left Side 2460px.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Red_Lionfish_Pterois_volitans_Left_Side_2460px.jpg/960px-Red_Lionfish_Pterois_volitans_Left_Side_2460px.jpg",
+   "license": "CC BY-SA 2.5",
+   "attribution": "Photo by and (C)2007 Derek Ramsey ( Ram-Man )",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Red_Lionfish_Pterois_volitans_Left_Side_2460px.jpg",
+   "sha256": "c58e97ed5301e558c72958ffffc5f5f866a377cbd1129b180892d97262688f72"
+  },
+  {
+   "taxon_id": "worms:207670",
+   "name": "Tridacna gigas",
+   "group": "Clams and mussels",
+   "title": "Giant clam black&white komodo.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Giant_clam_black%26white_komodo.jpg/960px-Giant_clam_black%26white_komodo.jpg",
+   "license": "CC BY-SA 3.0",
+   "attribution": "Nhobgood Nick Hobgood",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Giant_clam_black%26white_komodo.jpg",
+   "sha256": "f34ec6b6ac9b9a76e10537c6ef4f7c9d97861495faf7deed7fa76318b562977e"
+  },
+  {
+   "taxon_id": "worms:216384",
+   "name": "Nautilus pompilius",
+   "group": "Octopus, squid and nautilus",
+   "title": "Nautilus-JB-01.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Nautilus-JB-01.jpg/960px-Nautilus-JB-01.jpg",
+   "license": "Public domain",
+   "attribution": "J. Baecker",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Nautilus-JB-01.jpg",
+   "sha256": "cb0e5be4e5ba56727160ee0f7e507c05ce23ef0b7a852b7a5013fcdf5ce0d971"
+  },
+  {
+   "taxon_id": "worms:217426",
+   "name": "Aetobatus narinari",
+   "group": "Rays and chimaeras",
+   "title": "Spotted Eagle Ray (Aetobatus narinari)2.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Spotted_Eagle_Ray_%28Aetobatus_narinari%292.jpg/960px-Spotted_Eagle_Ray_%28Aetobatus_narinari%292.jpg",
+   "license": "CC BY 2.0",
+   "attribution": "john norton",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Spotted_Eagle_Ray_(Aetobatus_narinari)2.jpg",
+   "sha256": "cb126d3acf7331ddf22ab6be273025fe79e294073fb9d9cffbcb0ebe6048151f"
+  },
+  {
+   "taxon_id": "worms:217438",
+   "name": "Latimeria chalumnae",
+   "group": "Bony fishes",
+   "title": "Coelacanth off Pumula on the KwaZulu-Natal South Coast, South Africa, on 22 November 2019.png",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Coelacanth_off_Pumula_on_the_KwaZulu-Natal_South_Coast%2C_South_Africa%2C_on_22_November_2019.png/960px-Coelacanth_off_Pumula_on_the_KwaZulu-Natal_South_Coast%2C_South_Africa%2C_on_22_November_2019.png",
+   "license": "CC BY 4.0",
+   "attribution": "Bruce A.S. Henderson",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Coelacanth_off_Pumula_on_the_KwaZulu-Natal_South_Coast,_South_Africa,_on_22_November_2019.png",
+   "sha256": "475e57c8d303e9b045da49caa13b80053a1dab9a98df49fe7eb17e9e4bdc075b"
+  },
+  {
+   "taxon_id": "worms:220083",
+   "name": "Zanclus cornutus",
+   "group": "Bony fishes",
+   "title": "Ídolo moro (Zanclus cornutus), Los Cabos, Baja California, México, 2024-12-17, DD 54.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/%C3%8Ddolo_moro_%28Zanclus_cornutus%29%2C_Los_Cabos%2C_Baja_California%2C_M%C3%A9xico%2C_2024-12-17%2C_DD_54.jpg/960px-%C3%8Ddolo_moro_%28Zanclus_cornutus%29%2C_Los_Cabos%2C_Baja_California%2C_M%C3%A9xico%2C_2024-12-17%2C_DD_54.jpg",
+   "license": "CC BY-SA 4.0",
+   "attribution": "Diego Delso",
+   "page_url": "https://commons.wikimedia.org/wiki/File:%C3%8Ddolo_moro_(Zanclus_cornutus),_Los_Cabos,_Baja_California,_M%C3%A9xico,_2024-12-17,_DD_54.jpg",
+   "sha256": "1d024948c2eb086a4a8d41e15b3885f17929a2ab36a815dbdeb95c8937dd6a2f"
+  },
+  {
+   "taxon_id": "worms:255003",
+   "name": "Zalophus californianus",
+   "group": "Seals and sea cows",
+   "title": "Kalifornischer Seelöwe (Zalophus californianus), Territorialverhalten.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Kalifornischer_Seel%C3%B6we_%28Zalophus_californianus%29%2C_Territorialverhalten.jpg/960px-Kalifornischer_Seel%C3%B6we_%28Zalophus_californianus%29%2C_Territorialverhalten.jpg",
+   "license": "CC BY-SA 2.0",
+   "attribution": "marneejill",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Kalifornischer_Seel%C3%B6we_(Zalophus_californianus),_Territorialverhalten.jpg",
+   "sha256": "5342311972bcf34a859564e8c52115dc4c2b5f1cc97c34b24c158c068a7ae184"
+  }
+ ]
+}
