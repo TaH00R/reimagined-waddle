@@ -1,0 +1,153 @@
+{
+ "about": "Animals on the ocean page, chosen by eye from `waddle.cutouts --candidates` for a clean cutout. Drawings are marked. Build with `make cutouts`.",
+ "animals": [
+  {
+   "taxon_id": "worms:105847",
+   "name": "Rhincodon typus",
+   "sha1": "ca78e4ded8d60ef8e389a9f792c751dd9a72e198"
+  },
+  {
+   "taxon_id": "worms:137206",
+   "name": "Chelonia mydas",
+   "sha1": "5059ff501b7413d84a5417b99fb000beb78d99c7"
+  },
+  {
+   "taxon_id": "worms:140022",
+   "name": "Glaucus atlanticus",
+   "sha1": "63a4661a820c5368016f732685f80f731c2936e0"
+  },
+  {
+   "taxon_id": "worms:217422",
+   "name": "Taeniura lymma",
+   "sha1": "653dce0f47b3a8c6e7fb66694e663318d3a6c577"
+  },
+  {
+   "taxon_id": "worms:105801",
+   "name": "Prionace glauca",
+   "sha1": "3174b0bc644c1d94980c038afd021a9f37228e71"
+  },
+  {
+   "taxon_id": "worms:217426",
+   "name": "Aetobatus narinari",
+   "sha1": "07dd03494f011d768611a62cb6c6e76850dd0e84"
+  },
+  {
+   "taxon_id": "worms:107253",
+   "name": "Homarus gammarus",
+   "sha1": "88803778598947606cd8e3e3a7adefd4fb4f76d2"
+  },
+  {
+   "taxon_id": "worms:141444",
+   "name": "Sepia officinalis",
+   "sha1": "7d95570823dac0c1121b78452ba52d5cae16eab6"
+  },
+  {
+   "taxon_id": "worms:126421",
+   "name": "Sardina pilchardus",
+   "sha1": "26da995e30a58baa8c0e6366a69d6e632b62e0d4"
+  },
+  {
+   "taxon_id": "worms:123776",
+   "name": "Asterias rubens",
+   "sha1": "b71eef39731f455833a21a808b1dffc08f4611c1"
+  },
+  {
+   "taxon_id": "worms:344069",
+   "name": "Hydrophis ornatus",
+   "sha1": "ca511bb572d97cae1ab6a2911c0c3df98dd34df7"
+  },
+  {
+   "taxon_id": "worms:137209",
+   "name": "Dermochelys coriacea",
+   "sha1": "1d0fb45f16c02d446bad468c005b971e80c60806"
+  },
+  {
+   "taxon_id": "worms:127023",
+   "name": "Scomber scombrus",
+   "sha1": "3480559618984cc3acab7ba9240ef2b66c52f342"
+  },
+  {
+   "taxon_id": "worms:107254",
+   "name": "Nephrops norvegicus",
+   "sha1": "f394746c5c6ae82528d85c77279cb7d7f337c708"
+  },
+  {
+   "taxon_id": "worms:135301",
+   "name": "Cyanea capillata",
+   "sha1": "57586eb28fbc5930743e83a5d240a802154b8997"
+  },
+  {
+   "taxon_id": "worms:107649",
+   "name": "Pandalus borealis",
+   "sha1": "21d6b0a3e4267c796f33091341ab90057e680c87"
+  },
+  {
+   "taxon_id": "worms:124294",
+   "name": "Echinus melo",
+   "sha1": "23767c0776f38ee663d07026735a5dfb9436bc6b"
+  },
+  {
+   "taxon_id": "worms:110690",
+   "name": "Meganyctiphanes norvegica",
+   "sha1": "f34b5152935e10049227e83cab8bc5389b880c97"
+  },
+  {
+   "taxon_id": "worms:105824",
+   "name": "Chimaera monstrosa",
+   "sha1": "a3b7878f70d74024c7d8c7e70a2b518ad3500d07"
+  },
+  {
+   "taxon_id": "worms:342067",
+   "name": "Todarodes pacificus",
+   "sha1": "6aae947cfb6cf38b591622d3a54dd6a099604228"
+  },
+  {
+   "taxon_id": "worms:105919",
+   "name": "Somniosus microcephalus",
+   "sha1": "633621c8ec23fa50c68c8066802a1c53023afc2f"
+  },
+  {
+   "taxon_id": "worms:342236",
+   "name": "Nautilus macromphalus",
+   "sha1": "569a4445ee6353581e6210f8fec2773441887f61"
+  },
+  {
+   "taxon_id": "worms:141548",
+   "name": "Spirula spirula",
+   "sha1": "3974781f6befe949d88fa6ce09b2ebdd92fcf3a0",
+   "illustration": true
+  },
+  {
+   "taxon_id": "worms:342272",
+   "name": "Amphitretus pelagicus",
+   "sha1": "e6b92edea98b5c153178b7ea278229bd5ff9b0af",
+   "illustration": true
+  },
+  {
+   "taxon_id": "worms:105831",
+   "name": "Chlamydoselachus anguineus",
+   "sha1": "add618d17d3a0b015b2b909b9c37972841ca0f01"
+  },
+  {
+   "taxon_id": "worms:181382",
+   "name": "Ommastrephes bartramii",
+   "sha1": "14e5e050000f9c61d87a0944f1a45a704e37a0b8",
+   "illustration": true
+  },
+  {
+   "taxon_id": "worms:325299",
+   "name": "Mesonychoteuthis hamiltoni",
+   "sha1": "9ce4c8bc695f898311b32c9dcde35ce35ff44ed3"
+  },
+  {
+   "taxon_id": "worms:271418",
+   "name": "Hydrolagus trolli",
+   "sha1": "94953407943ecce4d3a91bb9239f7b7574626fef"
+  },
+  {
+   "taxon_id": "worms:141887",
+   "name": "Vampyroteuthis infernalis",
+   "sha1": "978b0e37b045dd0b9a7071ef3ebdc779ff593f6d"
+  }
+ ]
+}
