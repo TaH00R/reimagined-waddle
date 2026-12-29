@@ -1,0 +1,151 @@
+openapi: 3.1.0
+info:
+  title: Reimagined Waddle API
+  version: 0.1.0
+  description: >
+    Unknown values are null. Lengths carry their unit; depths are metres and
+    coordinates are WGS 84 degrees rounded to 0.1.
+servers: [{ url: http://127.0.0.1:8080 }]
+paths:
+  /healthz: { get: { summary: Process is up, responses: { "200": { description: OK } } } }
+  /readyz: { get: { summary: Database is reachable and migrated, responses: { "200": { description: Ready }, "503": { description: Not ready } } } }
+  /v1/species:
+    get:
+      summary: Search and filter species
+      parameters:
+        - { name: q, in: query, description: "Common or scientific name, synonym, group or higher taxon. Tolerates misspelling.", schema: { type: string, maxLength: 100 } }
+        - { name: habitat, in: query, schema: { enum: [marine, brackish, freshwater] } }
+        - { name: group, in: query, schema: { type: string } }
+        - { name: conservation, in: query, schema: { enum: [critically-endangered, endangered, vulnerable, near-threatened, least-concern, data-deficient] } }
+        - { name: min_depth, in: query, description: "Metres. Matches species with five or more sampled depths, at least a fifth of them in the band.", schema: { type: number, minimum: 0, maximum: 11000 } }
+        - { name: max_depth, in: query, schema: { type: number, minimum: 0, maximum: 11000 } }
+        - { name: has_model, in: query, schema: { const: "true" } }
+        - { name: limit, in: query, schema: { type: integer, minimum: 1, maximum: 100, default: 24 } }
+        - { name: cursor, in: query, description: Opaque value from next_cursor, schema: { type: string } }
+      responses:
+        "200":
+          description: One page
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [items, total, next_cursor]
+                properties:
+                  items: { type: array, items: { $ref: "#/components/schemas/Species" } }
+                  total: { type: integer }
+                  next_cursor: { type: [string, "null"] }
+        "400": { $ref: "#/components/responses/Error" }
+  /v1/species/{id}:
+    parameters: [{ $ref: "#/components/parameters/Taxon" }]
+    get:
+      summary: Species with names, classification, sourced assertions and photos
+      responses: { "200": { description: Species }, "404": { $ref: "#/components/responses/Error" } }
+  /v1/species/{id}/occurrences:
+    parameters: [{ $ref: "#/components/parameters/Taxon" }]
+    get:
+      summary: Sampled OBIS or GBIF records with their datasets
+      responses: { "200": { description: Points and sources }, "404": { $ref: "#/components/responses/Error" } }
+  /v1/species/{id}/assets:
+    parameters: [{ $ref: "#/components/parameters/Taxon" }]
+    get:
+      summary: Ready 3D models, newest first
+      responses: { "200": { description: Assets following contracts/asset.schema.json }, "404": { $ref: "#/components/responses/Error" } }
+  /v1/species/{id}/reconstructions:
+    parameters: [{ $ref: "#/components/parameters/Taxon" }]
+    post:
+      summary: Reconstruct a 3D model from one vetted photo
+      description: >
+        Returns the existing job when the same photo, model and pipeline version
+        were already used (200), otherwise queues a new job (202).
+      security: [{ token: [] }]
+      parameters: [{ name: Idempotency-Key, in: header, required: true, schema: { type: string, minLength: 8, maxLength: 200 } }]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              additionalProperties: false
+              required: [media_ids]
+              properties: { media_ids: { type: array, minItems: 1, maxItems: 1, items: { type: integer } } }
+      responses:
+        "200": { $ref: "#/components/responses/Job" }
+        "202": { $ref: "#/components/responses/Job" }
+        "400": { $ref: "#/components/responses/Error" }
+        "401": { $ref: "#/components/responses/Error" }
+        "409": { $ref: "#/components/responses/Error" }
+        "422": { $ref: "#/components/responses/Error" }
+        "429": { $ref: "#/components/responses/Error" }
+        "503": { $ref: "#/components/responses/Error" }
+  /v1/ocean: { get: { summary: "Animals with a background-free photo, by median sampled depth", responses: { "200": { description: Animals with photo credits } } } }
+  /v1/cutouts/{file}:
+    parameters: [{ name: file, in: path, required: true, description: "<media id>.webp", schema: { type: string } }]
+    get: { summary: Photo with its background removed, responses: { "200": { description: Image, content: { image/webp: {} } }, "404": { $ref: "#/components/responses/Error" } } }
+  /v1/facets: { get: { summary: Species count by group, responses: { "200": { description: Counts } } } }
+  /v1/queue: { get: { summary: "Queue depth, workers online and completion times", responses: { "200": { description: Status } } } }
+  /v1/jobs/{id}:
+    parameters: [{ $ref: "#/components/parameters/Id" }]
+    get:
+      summary: Job status
+      responses: { "200": { $ref: "#/components/responses/Job" }, "404": { $ref: "#/components/responses/Error" } }
+    delete:
+      summary: Cancel a queued or running job
+      security: [{ token: [] }]
+      responses:
+        "200": { $ref: "#/components/responses/Job" }
+        "401": { $ref: "#/components/responses/Error" }
+        "404": { $ref: "#/components/responses/Error" }
+        "409": { $ref: "#/components/responses/Error" }
+  /v1/jobs/{id}/events:
+    parameters: [{ $ref: "#/components/parameters/Id" }]
+    get:
+      summary: Server-sent "job" events, one per state change, until the job ends
+      responses: { "200": { description: Event stream, content: { text/event-stream: {} } }, "404": { $ref: "#/components/responses/Error" } }
+  /v1/assets/{id}:
+    parameters: [{ $ref: "#/components/parameters/Id" }]
+    get:
+      summary: Model metadata, licence, sources and measured metrics
+      responses: { "200": { description: Asset }, "404": { $ref: "#/components/responses/Error" } }
+  /v1/assets/{id}/model.glb:
+    parameters: [{ $ref: "#/components/parameters/Id" }]
+    get:
+      summary: The model file. Supports ranges and ETag.
+      responses: { "200": { description: Model, content: { model/gltf-binary: {} } }, "404": { $ref: "#/components/responses/Error" } }
+components:
+  securitySchemes: { token: { type: http, scheme: bearer } }
+  parameters:
+    Taxon: { name: id, in: path, required: true, schema: { type: string, examples: ["worms:105838"] } }
+    Id: { name: id, in: path, required: true, schema: { type: string } }
+  responses:
+    Job: { description: Job, content: { application/json: { schema: { $ref: "../../contracts/job.schema.json" } } } }
+    Error:
+      description: Error
+      content:
+        application/json:
+          schema:
+            type: object
+            required: [error]
+            properties:
+              error: { type: object, required: [code, message], properties: { code: { type: string }, message: { type: string } } }
+  schemas:
+    Species:
+      type: object
+      properties:
+        id: { type: string }
+        accepted_name: { type: string }
+        common_name: { type: [string, "null"] }
+        group: { type: string }
+        marine: { type: [boolean, "null"] }
+        brackish: { type: [boolean, "null"] }
+        freshwater: { type: [boolean, "null"] }
+        iucn_category: { type: [string, "null"], description: Most recent category recorded by WoRMS }
+        photo:
+          type: [object, "null"]
+          description: The photo best suited to reconstruction
+          properties:
+            suitability:
+              type: [string, "null"]
+              enum: [ok, cropped, several, unclear, not_whole, drawing, null]
+              description: Why the photo may make a poor model; null if not screened
+        has_model: { type: boolean }
+        matched_name: { type: [string, "null"], description: The recorded name that matched q }
